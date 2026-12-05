@@ -1,0 +1,2 @@
+# LifeReceipt AI
+Private local prototype for invoice OCR and purchase tracking. Install requirements and Tesseract OCR, then run `python -m flask --app app run`. Review extracted totals and dates before saving. Return and warranty dates are user-entered. No Gmail integration yet. No authentication: use only in a private runtime; do not expose publicly. SQLite stores purchase metadata, not original invoice files. Export CSV before Colab disconnects. Never commit private data.
